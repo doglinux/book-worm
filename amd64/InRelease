@@ -9,35 +9,35 @@ Codename: bookworm
 Architectures: amd64
 Components: main
 Description: DebianDog repository
-Date: Wed, 28 Oct 2026 17:09:35 +0000
+Date: Fri, 13 Nov 2026 16:38:04 +0000
 MD5Sum:
- 76c95a9bfdf5fa89b4e0983d0c42bfd1           582111 Packages
- 8d35a4492acdff42e70069943cb06963           182288 Packages.gz
- a8d6b7cdf65debff30afe45a96d45b82              189 Release
- 8d35a4492acdff42e70069943cb06963           182288 Translation-en.gz
+ eeff3b189803dabea850652f9ff18c03           583239 Packages
+ d3bf65d0ded9f362f01ffc6a04619ce3           182507 Packages.gz
+ 8841053478ced68a8272071b3be36599              189 Release
+ d3bf65d0ded9f362f01ffc6a04619ce3           182507 Translation-en.gz
 SHA1:
- 2b58cc52d25722e01d42f8f32d7b1853c6626c9d           582111 Packages
- 67e77aacb2464c1e0c7f5dfe46ff1d628aa23afb           182288 Packages.gz
- 3196a10a6245d63f13e69dd3cc1c68d0914694d8              189 Release
- 67e77aacb2464c1e0c7f5dfe46ff1d628aa23afb           182288 Translation-en.gz
+ 7f0abef7091d7d6422420ca4123108dd9893aed5           583239 Packages
+ 4739f3371422d06626db61f85dc3c75f8902134a           182507 Packages.gz
+ a03a2a98b20778052d2773b1d0d95be48ce01d32              189 Release
+ 4739f3371422d06626db61f85dc3c75f8902134a           182507 Translation-en.gz
 SHA256:
- d0730b5c5bf3d8664d944886f4dd12046514c0e600d3b5cbee8c2156279cef4a           582111 Packages
- 26b3a464b72e0a6c06be190da912adf12120e648ef2312728fd564d2237e660e           182288 Packages.gz
- 31185589632b34ea90872316de00c86f024c5e4172fd59825d3195c91ea1c1b4              189 Release
- 26b3a464b72e0a6c06be190da912adf12120e648ef2312728fd564d2237e660e           182288 Translation-en.gz
+ e2d5d3594a4bc52b0350a216a632b22f23998ecdf3b845ce9fa5783c7f729153           583239 Packages
+ f201258968e3929c0f8629732d6d09616c70dcce6c297c781a33fe2644652488           182507 Packages.gz
+ 9e86fa37974f915bd7aad9d86a7378c6c1fc45919ab9ebb8b3bcae9539b31e8e              189 Release
+ f201258968e3929c0f8629732d6d09616c70dcce6c297c781a33fe2644652488           182507 Translation-en.gz
 SHA512:
- 259adfbd9beb957d6b60df2e3064d46d0f3a38130acdb0c441eeee91dcb636e46f251a1e38449a7d7a0536755598bfac0ce78999f9b699a37495a72cb48af6dc           582111 Packages
- 1fa13138bf03224218e908aff5ce1719ad318a42bbdb8b87946eb327a6e6197acf361ccbb86fe4d2bb14fe571fc514883fc05ccbe1ef77da54f893049e4a49e7           182288 Packages.gz
- 912627e3963b15e9230ef7cc689355f2fcc0eb81021190996d444b75e828a40ec6e3c9a55e2a999de8cca52b2585ed9291f0d5aa9ad117dc5ea2925ab65acba8              189 Release
- 1fa13138bf03224218e908aff5ce1719ad318a42bbdb8b87946eb327a6e6197acf361ccbb86fe4d2bb14fe571fc514883fc05ccbe1ef77da54f893049e4a49e7           182288 Translation-en.gz
+ d8b8925a14fb1290c92998a1ca40ac04439b580d808e6a694704b9fb6b5de0475435058f7fadd56e8ba6b9f03926fddf04b889d5bb07a13dc0b7e5e959d06bf1           583239 Packages
+ bd73cd23daea1a54a6445221d0c5f5ea76320e28ab1fe35ad0cc1b13dde2df97745a5c188a31748290f57916caaf57fee99abd4a59cbd6342c09f1f685c85f9a           182507 Packages.gz
+ 547aad4f47d258a42670f9946116da8e90b404e651d6e7c4ec88504d06f57a150803148ee886c2f1aaa8e56bc27a5b402cee8ab8bba35b7d3e582fc1c07e05b7              189 Release
+ bd73cd23daea1a54a6445221d0c5f5ea76320e28ab1fe35ad0cc1b13dde2df97745a5c188a31748290f57916caaf57fee99abd4a59cbd6342c09f1f685c85f9a           182507 Translation-en.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQEzBAEBCAAdFiEEEzvZDupk2V//eP5nrYe8en1zCB0FAmriLE8ACgkQrYe8en1z
-CB2bwAf+LP2ewMTUp97tKoIt4apU2e4qRRAvKjXK+Itzj7Ip9x0swu28cKmaHJnA
-NZ+IQmwH+zERbZl40LUDQCGUhS4l+I16UVGIHr4VTtPYvxeoBulVCsFrq8BlR7kh
-pW7rvgsuHBpiJJc8saHRjjZhzWQ+FPByzSBIr5yl742GrVoQVEzVqQkGHNIwNA+S
-qS+A4xp9btMO7/wkOe4blAonxw50QKhBMJ4cso6+Q7rq0Mv4CrMJ5obIBfu07iT6
-3G9YgU7Y1mASGcuFk0Ruj+hCV/F6Tvx+Zc/ndMmSHboJ9fkCt+EVV+3FCcFc6n2k
-z56PJ62CKHEMeaGFQ6tFtKt66SngtQ==
-=OCD+
+iQEzBAEBCAAdFiEEEzvZDupk2V//eP5nrYe8en1zCB0FAmr3POwACgkQrYe8en1z
+CB3djwf9GliAQdaP6JnC6wqLt2sEfRQtUuKxZPmDgishiUaZOO6/K3wcx0qN7Yao
+Y+E1x5fW+M0ZXPooAr7B0c0tm79Uy/lLugoXEM/ReJg5Bak0PxHcbwSp2jN0yedd
+/Run9sb+/77D+tortDns7ry7x5JAXct9Klfy/fjcnumKUiNFb/8zi9cw3pCQ7MiX
+bB1k5MXfaZhyV+iQLd3HrM79G+Re63r7jXwDh4vFzsVGKSvb7eoHBtQW6Mz2WNNG
+tHjZK12y4nNsTxUaUgAhZpNBfVGFXhfD9cNFj79XmIkdOz41h2AGFjsP1MH/WzSf
+79uHyOv5Ucd67dmkDQdlrxtLRR2GuA==
+=J4D+
 -----END PGP SIGNATURE-----

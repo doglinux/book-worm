@@ -9,35 +9,35 @@ Codename: bookworm
 Architectures: i386
 Components: main
 Description: DebianDog repository
-Date: Wed, 28 Oct 2026 17:09:10 +0000
+Date: Fri, 13 Nov 2026 16:37:36 +0000
 MD5Sum:
- e1a106ea1a136f967a3f6ce0b2086ce3           581425 Packages
- eae32ec4f014a789d4b7995126403f7c           185984 Packages.gz
- 0512037329ce13c6d09a41f97820688c              188 Release
- eae32ec4f014a789d4b7995126403f7c           185984 Translation-en.gz
+ 696dba16b5dd9ed81d9dc63d9872e622           582556 Packages
+ 5fb3b962de9e503ae41f0e763dfffa52           186181 Packages.gz
+ ad9b2c8ae8ba63a1d28fe238a2caa3aa              188 Release
+ 5fb3b962de9e503ae41f0e763dfffa52           186181 Translation-en.gz
 SHA1:
- 03fbfd13790a2eb035db9dcb52e6e7c2e61c0a30           581425 Packages
- 4bd8ea030add4092271222416f6fa1b40a0df87f           185984 Packages.gz
- dc4fa7d9c4b70a18288b8a1762340fe583f200fe              188 Release
- 4bd8ea030add4092271222416f6fa1b40a0df87f           185984 Translation-en.gz
+ 777ec3b2dbb1a0489a27d9e56f3d3bde2f4384c8           582556 Packages
+ 8ce87c3c00be9129f836d4d13cae0c15f8ae74a1           186181 Packages.gz
+ a17a25451b1ae96f0395d393a50b3c9f0537321d              188 Release
+ 8ce87c3c00be9129f836d4d13cae0c15f8ae74a1           186181 Translation-en.gz
 SHA256:
- 6e79ad4c6d6e070984f418d5f803dfed38f012b701eb66c4465ae54e4a62a904           581425 Packages
- b756df4575b73288851b1b50be65ba33226f70f5fbea7a7baf6c02a471ede50c           185984 Packages.gz
- 1ef8f3454cdce3c0e8f3d28be912882855a56392d123e0c867f6f8a957dcfe21              188 Release
- b756df4575b73288851b1b50be65ba33226f70f5fbea7a7baf6c02a471ede50c           185984 Translation-en.gz
+ 39bb60ee2423f927324e6e3da63a6ecc570781fd0337688a13d2ef34655bdb24           582556 Packages
+ f6f5c4e5d523b538fb8340fe3ed7556b39b4a1589345733b53f2b544495194db           186181 Packages.gz
+ 4aab1b976089de47d0455969b014af0ce177e8199f79f532f35c9bc41003735e              188 Release
+ f6f5c4e5d523b538fb8340fe3ed7556b39b4a1589345733b53f2b544495194db           186181 Translation-en.gz
 SHA512:
- 1b594e47fcdfa537ba7b5016f0c0d3e7d2c1413e3e02b52a754e877aa0ff46ba02e2ad9b43445c9d552cbb542ab898009a41e6e82add97fe4d620ab43acee07a           581425 Packages
- e7ca6f272d270d418c7d3108807df01a3ba36d427a041d127de9dbc5379ce698a67e36d54380f17aa3fc2dd292784dfa941a60ec6c6401a98123a3ba77f2dc19           185984 Packages.gz
- a7cf8c96df535c005ed7817b07736ea6931707be849a8a4cadd839071242d525a948bf93a9d7e5a2db2b83f380e26472afbe816bb17a9520b8935721aeb09742              188 Release
- e7ca6f272d270d418c7d3108807df01a3ba36d427a041d127de9dbc5379ce698a67e36d54380f17aa3fc2dd292784dfa941a60ec6c6401a98123a3ba77f2dc19           185984 Translation-en.gz
+ 3dfa2572bce0bcb0f9c33edddc5c8bb896cb374a594296d4981c4fde9d157cdcbfdb9b2059d7b22cf0e60da9b0809e64a9e9151048efa3ce03cc1213e847497f           582556 Packages
+ 6bdf2962d03a64dda45299c999e226823632b783ba36b8c1a727873085702fad947ecd78edd71249f73ebcaacf5130ff910b501db6cedf7873441868fda11f6d           186181 Packages.gz
+ 928b8d486438111245130db67c45021e4664528e8140fa5931b14e523167a47d03cd6cc479cacd90fef81bcffbc8a40fa95fd7300b73a0bd7e90fcb427271966              188 Release
+ 6bdf2962d03a64dda45299c999e226823632b783ba36b8c1a727873085702fad947ecd78edd71249f73ebcaacf5130ff910b501db6cedf7873441868fda11f6d           186181 Translation-en.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQEzBAEBCAAdFiEEEzvZDupk2V//eP5nrYe8en1zCB0FAmriLDcACgkQrYe8en1z
-CB27hgf+M0s35mCLkIR2mh2ZenFYUWJszaPQqoy5yebtQ+6qh6le5ugjXlEfabRK
-zbmTfZ+ArTndpdtHn2SmbM6GNAZLxfYNZuDQIB+nK7PE4XpA1hBQDjuBhSJDwFz1
-6fyBDN6g9S8DjLScx6V+OBsBUh4uO/hRMf8BmO+sAXtBIBKrwVIRm6z95420vwno
-715xIVS51H8rLbRD0q7Mhr73b8uKw2VSUNmngajWg3mm9m+Rr9cTqhTe2W//ywPQ
-UaEauW7bMv5uCYAZ98WO32mBXlnRqK8gtur/4My2ptvnBXJ9hZ5Ib21ob4DBZa2c
-B20gy5QXTSps2vuKa2jENO+v9cRKdg==
-=O3Z3
+iQEzBAEBCAAdFiEEEzvZDupk2V//eP5nrYe8en1zCB0FAmr3PNAACgkQrYe8en1z
+CB0FSQgAhnaNxnKaZK2svxQ5SEVfKy1CMl1G5LwvJ61ljl2CiK16rHuSa6+81V6I
+QFtdlZubRwaVJJIUNQJ1bcVrzIx/rmCC29+AdIU5c1RYAKwXv9Lh8WU295MfAUMZ
+wdnWUzcje3A4cZxankVL3y4W8+CyH779JdTZHvC42iOdwxu5xCLfu38rmmQ5HQ9b
+2U+jbx+9XeruKNjR3a1+F82JEniQYr5d9M7rcB+/CvCZvjXsygdiVQfmZjYAHFaZ
+CZ+F9YkHXXB7In8XgwwY9Va3AbTfRLID8roiLHSw3QZIzAiRrIph+I/XIaUNpwRs
+bQJfMNcIkJjRogsArlEKciO9xbvCYw==
+=gTAW
 -----END PGP SIGNATURE-----
