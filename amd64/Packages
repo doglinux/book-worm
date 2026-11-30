@@ -13521,6 +13521,32 @@ Description: Internet Radio Player
 
 Package: yradio
 Architecture: amd64
+Version: 1.9.6-6
+Priority: optional
+Section: utilities
+Maintainer: fredx181
+Installed-Size: 2478
+Depends: yad (>= 1:0.36.0), mpv, xdotool, streamripper, curl, gawk
+Filename: ./yradio_1.9.6-6_amd64.deb
+Size: 493216
+MD5sum: dff66b88cec9e9f988f4985f05e402b5
+SHA1: c23dfe16e1ec801432bbc7602119347c6895bcbe
+SHA256: 25f4b243ed0fb306f79819085cac9ecb2441a51cf8794d8a3d84f2932dd8a68e
+SHA512: f1e325ebc555c1f54d3e49f40a26b13c32a0b3a95e5ae6735997c59a0dc2e053a4839a51255eebbe85dd717a50d1c644229f586a429dcee9a31925ce233c221c
+Description: Internet Radio Player
+ v1.3, works with mpv and mplayer
+ v1.7, direct online search
+ v1.8, volume fix for in case pipewire or pulseaudio running
+ v1.8.2-0, fixed that playing with mpv didn't work properly
+ v1.9.1, not depending on 'jq' anymore, using csv extracting for search
+ v1.9.2, portable setup with yad GTK3 included
+ v1.9.3, fix for when containing special chars (e.g. &) in search query
+ v1.9.4, streamripping done with mpv (and lua script) instead of streamripper
+ v1.9.5, stream ripping fix for when ripping multiple streams
+ v1.9.6, more stream ripping fixes
+
+Package: yradio
+Architecture: amd64
 Version: 1.9.6
 Priority: optional
 Section: utilities
